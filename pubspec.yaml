@@ -1,0 +1,27 @@
+name: learn_or_die
+description: لعبة تعلم أو مت
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  audioplayers: ^6.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/edit_the_uploaded_im.png
+    - assets/new_signup_bg.png
+    - assets/strat_screen.png
+    - assets/main_background.png
+    - assets/start_sound.mp3
